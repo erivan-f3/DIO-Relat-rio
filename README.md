@@ -1,2 +1,2 @@
-# DIO-Relat-rio
+# DIO-Relatório
 Entrega de projeto 
