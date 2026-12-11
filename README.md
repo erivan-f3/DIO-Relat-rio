@@ -124,7 +124,9 @@ PORT   STATE SERVICE VERSION\
 
 ### Confirmação manual de acesso via cliente FTP:
 
-ftp 192.168.56.102 \
+``bash
+	Comando: ftp 192.168.56.102 \
+``
 Connected to 192.168.56.102.\
 220 (vsFTPd 2.3.4)\
 Name (192.168.56.102:tokimara): Anonymous\
