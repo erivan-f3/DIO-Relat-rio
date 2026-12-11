@@ -1,4 +1,4 @@
-#Criação das máquinas virtual
+**Criação das máquinas virtual**  
 📄 [Abrir relatório em PDF](Configuração_inicial.pdf)
 \
 # Relatório de Pentest — Empresa X
