@@ -26,8 +26,7 @@ Conforme combinado com o contratante, os testes foram direcionados aos seguintes
 Na fase de reconhecimento, foram identificadas diversas portas e serviços ativos no host `192.168.56.102`, mas a análise aprofundada focou nos serviços combinados no escopo.
 
 ### Varredura de Portas (`Nmap`)
-``texto 
-Nmap 7.991 ( [https://nmap.org](https://nmap.org) ) at 2026-12-10 14:46 -0300
+``texto Nmap 7.991 ( [https://nmap.org](https://nmap.org) ) at 2026-12-10 14:46 -0300
 Nmap scan report for 192.168.56.102
 Host is up (0.00028s latency).
 Not shown: 977 closed tcp ports (reset)
